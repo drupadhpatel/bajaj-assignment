@@ -1,0 +1,11 @@
+hiring:
+  generate-url: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+  name: "DRUPAD H PATEL"
+  reg-no: "PES2UG22CS188"
+  email: "drupadpatel62@gmail.com"
+
+spring:
+  main:
+    banner-mode: "off"
+
+
